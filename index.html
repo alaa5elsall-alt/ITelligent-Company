@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITelligent - شريكك التكنولوجي الموثوق</title>
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+  
+    <link rel="stylesheet" href="style.css">
+
+ 
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#0A4A9C', // اللون الأزرق العميق
+                        'secondary-cyan': '#00BFFF', // اللون السماوي اللامع
+                        'bg-light': '#F8F9FA',
+                        'text-dark': '#343A40',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Arial', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-right bg-white">
+
+    <!-- شريط التنقل (Navbar) -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg transition duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- الشعار -->
+            <div class="text-3xl font-extrabold text-primary-blue">
+                ITelligent <span class="text-secondary-cyan">.</span>
+            </div>
+
+            <!-- روابط التنقل لسطح المكتب -->
+            <nav class="hidden md:flex space-x-reverse space-x-6 text-lg font-medium">
+                <a href="#about" class="nav-link text-text-dark hover:text-secondary-cyan transition duration-300">من نحن</a>
+                <a href="#contact" class="nav-link text-text-dark hover:text-secondary-cyan transition duration-300">اتصل بنا</a>
+            </nav>
+
+            <!-- زر قائمة الجوال -->
+            <button id="mobile-menu-button" class="md:hidden text-text-dark focus:outline-none p-2 rounded-lg hover:bg-gray-100">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+
+        <!-- قائمة الجوال (تختفي وتظهر بواسطة JS) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <a href="#about" class="block py-3 px-4 text-text-dark hover:bg-gray-100 border-b">من نحن</a>
+            <a href="#services" class="block py-3 px-4 text-text-dark hover:bg-gray-100 border-b">خدماتنا</a>
+            <a href="#contact" class="block py-3 px-4 text-text-dark hover:bg-gray-100">اتصل بنا</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- قسم ترويجي (Hero Section) -->
+        <section id="about" class="bg-primary-blue text-white pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden relative">
+            <div class="container mx-auto px-4 text-center z-10 relative">
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-4 animate-fade-in-down">ITelligent</h1>
+                <p class="text-xl md:text-3xl mb-8 max-w-3xl mx-auto font-light animate-fade-in-up">
+                    حلول تكنولوجية ذكية ومستدامة - شريكك الموثوق منذ 2009.
+                </p>
+                <div class="inline-block bg-secondary-cyan text-primary-blue font-bold py-3 px-8 rounded-full shadow-xl text-lg hover:bg-opacity-90 transition duration-300 transform hover:scale-105">
+                    15 عاماً من الخبرة التقنية
+                </div>
+            </div>
+            <!-- خلفية الموجة (مُصممة بـ CSS) -->
+            <div class="wave-bg"></div>
+        </section>
+
+        <!-- قسم نظرة عامة ورسالة الشركة -->
+        <section class="bg-bg-light py-16 md:py-24">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-3xl md:text-4xl font-bold mb-10 text-primary-blue">رسالتنا وقيمنا</h2>
+                
+                <div class="grid md:grid-cols-2 gap-10 items-start">
+                    <!-- عمود الالتزام والخبرة -->
+                    <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-primary-blue transform hover:scale-[1.01] transition duration-500 card-hover">
+                        <h3 class="text-2xl font-semibold mb-4 text-text-dark">ملتزمون بحلول أبسط وأذكى</h3>
+                        <p class="text-lg leading-relaxed mb-6">
+                            ITelligent هي شركة خدمات تكنولوجية احترافية مقرها في مصر. نحن ملتزمون بمساعدة عملائنا في بناء حلول **أذكى وأبسط** في عالم يتزايد فيه التعقيد والترابط والأتمتة.
+                        </p>
+                        <ul class="list-disc pr-6 space-y-2 text-md text-gray-700">
+                            <li>تقليل التكاليف التشغيلية.</li>
+                            <li>إدارة المخاطر التقنية بكفاءة.</li>
+                            <li>تحسين خدمات تكنولوجيا المعلومات.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- عمود الرؤية والمهمة (UMEEL) -->
+                    <div class="p-6 bg-white rounded-xl shadow-lg border-t-4 border-secondary-cyan card-hover transform hover:scale-[1.01] transition duration-500">
+                        <h4 class="text-xl font-bold mb-4 text-secondary-cyan">الرؤية (Vision)</h4>
+                        <p class="mb-6 border-r-4 border-gray-200 pr-4 italic text-gray-700">
+                            أن نكون الشريك والاستشاري التقني (ICT) المفضل والموثوق للقطاع التجاري في مصر والشرق الأوسط.
+                        </p>
+                        <h4 class="text-xl font-bold mb-4 text-secondary-cyan">المهمة - استراتيجية UMEEL</h4>
+                        <p class="mb-2 font-medium">مهمتنا الوحيدة هي: **"نجاح العميل"**، ونحققها من خلال:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center mt-4">
+                            <div class="p-3 bg-primary-blue text-white rounded-lg shadow-md hover:bg-opacity-90 transition duration-300">
+                                <span class="text-3xl font-extrabold block">U</span>
+                                <span class="text-xs">فهم الاحتياج</span>
+                            </div>
+                            <div class="p-3 bg-primary-blue text-white rounded-lg shadow-md hover:bg-opacity-90 transition duration-300">
+                                <span class="text-3xl font-extrabold block">M</span>
+                                <span class="text-xs">تصميم الحل</span>
+                            </div>
+                            <div class="p-3 bg-primary-blue text-white rounded-lg shadow-md hover:bg-opacity-90 transition duration-300">
+                                <span class="text-3xl font-extrabold block">EEL</span>
+                                <span class="text-xs">التفوق والتعلم</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الخدمات -->
+        <section id="services" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-3xl md:text-4xl font-bold mb-12 text-primary-blue">خدماتنا وحلولنا التكنولوجية</h2>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- بطاقة الخدمة 1 -->
+                    <div class="service-card p-6 bg-bg-light rounded-xl shadow-md border-b-4 border-secondary-cyan transform transition duration-500 hover:shadow-xl hover:-translate-y-1">
+                        <h3 class="text-xl font-bold mb-3 text-primary-blue">البنية التحتية للشبكات</h3>
+                        <p class="text-sm text-gray-700">حلول متكاملة للكابلات المهيكلة (Structured Cabling)، لدمج البيانات والصوت والفيديو، مما يضمن شبكة مرنة تواكب نمو أعمالك.</p>
+                    </div>
+
+                    <!-- بطاقة الخدمة 2 -->
+                    <div class="service-card p-6 bg-bg-light rounded-xl shadow-md border-b-4 border-secondary-cyan transform transition duration-500 hover:shadow-xl hover:-translate-y-1">
+                        <h3 class="text-xl font-bold mb-3 text-primary-blue">حلول الشبكات اللاسلكية</h3>
+                        <p class="text-sm text-gray-700">من مسح الموقع اللاسلكي (Site Survey) إلى التنفيذ الآمن، نقدم تغطية عالية الجودة تتيح المرونة والتنقل في أصعب البيئات.</p>
+                    </div>
+
+                    <!-- بطاقة الخدمة 3 -->
+                    <div class="service-card p-6 bg-bg-light rounded-xl shadow-md border-b-4 border-secondary-cyan transform transition duration-500 hover:shadow-xl hover:-translate-y-1">
+                        <h3 class="text-xl font-bold mb-3 text-primary-blue">الاستشارات والدعم الفني</h3>
+                        <p class="text-sm text-gray-700">نربط بين احتياجات العمل والخبرة التقنية. دعم في جميع مراحل المشروع: التخطيط، وثائق المناقصات، الهندسة القيمية، والمراجعات التشغيلية.</p>
+                    </div>
+
+                    <!-- بطاقة الخدمة 4 -->
+                    <div class="service-card p-6 bg-bg-light rounded-xl shadow-md border-b-4 border-secondary-cyan transform transition duration-500 hover:shadow-xl hover:-translate-y-1">
+                        <h3 class="text-xl font-bold mb-3 text-primary-blue">توريد الأجهزة والمعدات</h3>
+                        <p class="text-sm text-gray-700">توريد أنظمة الكمبيوتر، الطابعات، أجهزة الشبكات، وأجهزة التخزين. شريك موزع للعلامات التجارية الكبرى.</p>
+                    </div>
+
+                    <!-- بطاقة الخدمة 5 -->
+                    <div class="service-card p-6 bg-bg-light rounded-xl shadow-md border-b-4 border-secondary-cyan transform transition duration-500 hover:shadow-xl hover:-translate-y-1">
+                        <h3 class="text-xl font-bold mb-3 text-primary-blue">حلول المحاكاة الافتراضية</h3>
+                        <p class="text-sm text-gray-700">تصميم وتنفيذ ودعم لمشاريع المحاكاة الافتراضية (VMware و Microsoft) لتحسين استغلال الموارد وتقليل النفقات الرأسمالية.</p>
+                    </div>
+                    
+                    <!-- بطاقة الخدمة 6 -->
+                    <div class="service-card p-6 bg-bg-light rounded-xl shadow-md border-b-4 border-secondary-cyan transform transition duration-500 hover:shadow-xl hover:-translate-y-1">
+                        <h3 class="text-xl font-bold mb-3 text-primary-blue">تصميم وتطوير المواقع</h3>
+                        <p class="text-sm text-gray-700">نطور مواقع تعكس علامتك التجارية وتوصل رسالتك بوضوح لعملائك المحتملين، سواء للبيع أو الإعلان.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المشاريع (Portfolio) -->
+        <section id="projects" class="bg-primary-blue py-16 md:py-24 text-white">
+            <div class="container mx-auto px-4">
+                <h2 class="section-title text-3xl md:text-4xl font-bold mb-12 text-secondary-cyan">مشاريعنا المنجزة</h2>
+                <p class="text-lg mb-8 max-w-4xl mx-auto">عملنا على مشاريع حيوية تتطلب دقة وتكاملاً عالياً في الأنظمة، منها:</p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    
+                    
+                    
+                    
+                    
+                   
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الاتصال (Call-to-Action) -->
+        <section id="contact" class="py-16 md:py-24 bg-bg-light">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-primary-blue">تحدث مع خبير الآن</h2>
+                <p class="text-xl mb-10 max-w-2xl mx-auto text-gray-700">
+                    نحن جاهزون لتقديم الاستشارة اللازمة لمشروعك. تواصل معنا مباشرة:
+                </p>
+
+                <div class="max-w-xl mx-auto p-8 rounded-xl shadow-2xl bg-white border-t-8 border-secondary-cyan transform hover:scale-[1.02] transition duration-500">
+                    <div class="mb-6">
+                        <p class="text-lg font-semibold text-text-dark mb-2">للتواصل المباشر والاستفسارات:</p>
+                        <!-- رابط رقم الهاتف والواتساب -->
+                        <a href="https://wa.me/201013134226" target="_blank" class="text-4xl font-extrabold text-secondary-cyan hover:text-primary-blue transition duration-300 block mb-4 animate-pulse-slow">
+                            01013134226
+                        </a>
+                        <p class="text-sm text-gray-500">(يمكنك الضغط للاتصال أو التواصل عبر واتساب)</p>
+                    </div>
+                    
+                    <div class="border-t border-gray-200 pt-6">
+                        <p class="text-lg font-semibold text-text-dark mb-2">المقر الرئيسي:</p>
+                        <p class="text-md text-gray-600">12 كلية البنات مشروع - خلف دار الدفاع الجوي، مصر</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-text-dark text-white py-6">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2024 ITelligent. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- استدعاء ملف JavaScript للحركات والتفاعلات -->
+    <script src="script.js"></script>
+</body>
+</html>
